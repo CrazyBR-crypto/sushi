@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --text-color: white;
+    --btn-reset: rgba(255, 0, 0, 0.391);
+    --btn-reset-hover: rgba(255, 0, 0, 0.579);
+    touch-action: pan-x pan-y;
+}
+
+body {
+    background-color: #380038;
+    font-family: "Inter", sans-serif;
+    color: var(--text-color);
+    padding: 24px 0;
+}
+
+#container {
+    display: flex;
+    flex-wrap: wrap; /* O segredo da responsividade! */
+    width: 100%;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+    padding: 0 16px;
+}
+
+/* Configuração Geral dos Cards */
+.card {
+    width: 100%;
+    max-width: 420px; /* Cresce no máximo até 420px, mas encolhe se precisar */
+    height: 650px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column; /* Permite organizar os itens internamente */
+    position: relative;
+}
+
+/* Backgrounds de cada card */
+#sashimi { background: black url(./images/peixe-cru.jpg) center/cover; }
+#sushis { background: url(./images/tipos-de-sushi.jpg) no-repeat center/cover; }
+#temaki { background: url(./images/404-Temaki-Salmão-Cheese.jpg) no-repeat center/cover; }
+#sweet { background: url(./images/harumaki-doce.jpg) center/cover; }
+
+.card h1 {
+    text-align: center;
+    padding: 26px;
+}
+
+.card h2 {
+    font-size: 32px;
+    height: 64px;
+    width: 90%;
+    max-width: 380px;
+    border-radius: 6px;
+    background-color: rgba(0, 0, 0, 0.435);
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card span {
+    font-size: 32px;
+}
+
+/* Configuração dos botões (+ e -) */
+.counter-group {
+    display: flex;
+    height: 120px;
+    gap: 16px;
+    margin-top: auto; /* Empurra os botões lá para baixo do card automaticamente */
+    padding-bottom: 12px;
+    justify-content: center;
+}
+
+.counter-group button {
+    height: 70px;
+    background-color: var(--text-color);
+    border-radius: 16px;
+    border: 0;
+    color: black;
+    padding: 12px 26px;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+.counter-group button:hover {
+    background-color: black;
+    color: var(--text-color);
+}
+
+/* Botão Reset */
+.btn-reset {
+    display: block;
+    height: 52px;
+    width: 110px;
+    color: var(--text-color);
+    background: var(--btn-reset);
+    margin: 0 auto 20px auto;
+    border-radius: 16px;
+    border: 0;
+    text-transform: uppercase;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-reset:hover {
+    background-color: var(--btn-reset-hover);
+}
+
+/* Rodapé Totais */
+#values {
+    margin-top: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    text-align: center;
+}
+
+/* Ajustes para telas de celulares pequenos */
+@media (max-width: 480px) {
+    .card {
+        height: 500px;
+    }
+    .card h2, .card span {
+        font-size: 22px;
+    }
+}

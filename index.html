@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador Sushi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="container">
+        <div id="sashimi" class="card">
+            <h1>Sashimis variados</h1>
+            <h2>Your Count is : &nbsp;<span id="number">0</span></h2>
+            <div class="counter-group">
+                <button id="btnadd">+</button>
+                <button id="btndim">-</button>
+            </div>
+            <button id="reset" class="btn-reset">Reset</button>
+        </div>
+        
+        <div id="sushis" class="card">
+            <h1>Sushis Variados</h1>
+            <h2>Your Count is : &nbsp;<span id="numberSushi">0</span></h2>
+            <div class="counter-group">
+                <button id="btnaddSushi">+</button>
+                <button id="btndimSushi">-</button>
+            </div>
+            <button id="resetSushi" class="btn-reset">Reset</button>
+        </div>
+        
+        <div id="temaki" class="card">
+            <h1>Temaki Variados</h1>
+            <h2>Your Count is : &nbsp;<span id="numberTemaki">0</span></h2>
+            <div class="counter-group">
+                <button id="btnaddTemaki">+</button>
+                <button id="btndimTemaki">-</button>
+            </div>
+            <button id="resetTemaki" class="btn-reset">Reset</button>
+        </div>
+        
+        <div id="sweet" class="card"> 
+            <h1>Doces Variados</h1>
+            <h2>Your Count is : &nbsp;<span id="numberSweet">0</span></h2>
+            <div class="counter-group">
+                <button id="btnaddSweet">+</button>
+                <button id="btndimSweet">-</button>
+            </div>
+            <button id="resetSweet" class="btn-reset">Reset</button>
+        </div>
+    </div>
+
+    <div id="values">
+        <h2 class="total">Total: &nbsp;<span id="total">0</span></h2>
+        <h1 class="peso">Total Weight : &nbsp;<span id="peso">0</span></h1>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
